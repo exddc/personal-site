@@ -56,7 +56,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: siteConfig.name,
     description: siteConfig.description,
-    creator: "@timooweiss",
+    creator: "@timoweiss",
     images: [{ url: "/opengraph-image.jpg", width: 1200, height: 630 }],
   },
   icons: { icon: "/icon.jpg", apple: "/icon.png" },

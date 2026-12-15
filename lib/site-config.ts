@@ -10,7 +10,7 @@ export const siteConfig = {
   },
   socialLinks: [
     { label: "GitHub", href: "https://github.com/exddc" },
-    { label: "X (Twitter)", href: "https://x.com/timooweiss" },
+    { label: "X (Twitter)", href: "https://x.com/timoweiss" },
     { label: "LinkedIn", href: "https://linkedin.com/in/timoweiss" },
   ],
 } as const;
